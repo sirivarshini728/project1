@@ -17,3 +17,14 @@ elif choice == "2":
     amount = int(input("Enter deposit amount: 1000000"))
     balance += amount
     print(f"Deposited! New balance: ₹{101000}")
+
+
+    # Branch withdrawal
+elif choice == "3":
+    amount = int(input("Enter withdrawal amount:10000000 "))
+    if amount <= balance:  # Nested branch
+        balance -= amount
+        print(f"Withdrawn! New balance: ₹{balance}")
+    else:
+        print("Insufficient funds.")
+
